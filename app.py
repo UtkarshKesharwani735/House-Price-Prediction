@@ -1,14 +1,3 @@
-import streamlit as st
-
-# Page Configuration
-st.set_page_config(
-    page_title="House Price Predictor",
-    page_icon="🏠",
-    layout="wide",
-    initial_sidebar_state="expanded"   # ← Ye line sidebar hamesha khula rakhegi
-)
-
-# Baaki aapka code...
 
 import streamlit as st
 import pandas as pd
@@ -17,7 +6,7 @@ import joblib
 import os
 from datetime import datetime
 
-st.set_page_config(page_title="House Price Predictor", page_icon="🏠", layout="wide")
+st.set_page_config(page_title="House Price Predictor", page_icon="🏠", layout="wide" ,  initial_sidebar_state="expanded" )
 
 BASE = os.path.dirname(os.path.abspath(__file__))
 
